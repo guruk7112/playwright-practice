@@ -1,0 +1,11 @@
+{
+   "url":"http://49.249.28.218:8081/TestServer/",
+   "admin": {
+      "un": "admin",
+      "pwd": "Test@12345"
+   },
+   "user": {
+      "un": "phpgurukulteam@gmail.com",
+      "pwd": "Test@123"
+   }
+}

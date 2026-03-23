@@ -1,0 +1,14 @@
+[
+    {
+    "url":"https://practicetestautomation.com/practice-test-login/",
+    "username": "student", "password":"Passwd23"
+},
+{ 
+    "url":"https://practicetestautomation.com/practice-test-login/",
+    "username": "studesdnt", "password":"Password123"
+},
+{ 
+    "url":"https://practicetestautomation.com/practice-test-login/",
+    "username": "student", "password":"Password123"
+}
+]

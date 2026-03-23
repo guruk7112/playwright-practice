@@ -1,0 +1,18 @@
+{
+    "url": "https://demo.procurehere.com/login",
+    "login": [
+        {
+            "username": "INTELCORE7@YOPMAIL.COM",
+            "password": "Orange@123",
+            "type": "pass"
+        },
+        {
+            "username": "INTELCORE7@YOPMAIL.COM",
+            "password": "backslash",
+            "type": "clear"
+        },
+        {
+            "username": "1CLOUDHUB@PH.COM",
+            "password": "Orange@123",
+            "type": "clear"
+        } ] }
